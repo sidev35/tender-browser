@@ -4078,5 +4078,22 @@
     "firstSeen": "2026-12-05",
     "searchText": null,
     "searchHint": null
+  },
+  {
+    "id": "AUTO-31acc424bd",
+    "desc": "Tender For Selection Of Consortium Partner For Design, Development, Deployment, Operation And Maintenance Of Unified Nhai Atms Software”.",
+    "refNo": null,
+    "location": "Delhi",
+    "country": "India",
+    "value": null,
+    "dueDate": "2026-12-14",
+    "dueTime": null,
+    "category": "Traffic Management & ITS",
+    "source": "TenderDetail (traffic management listings)",
+    "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58818035/2323fa171c0263181696f724459340f5",
+    "linkType": "direct",
+    "firstSeen": "2026-12-06",
+    "searchText": null,
+    "searchHint": null
   }
 ]
