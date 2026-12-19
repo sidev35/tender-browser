@@ -4911,5 +4911,39 @@
     "firstSeen": "2026-12-19",
     "searchText": null,
     "searchHint": null
+  },
+  {
+    "id": "AUTO-190a476e8e",
+    "desc": "Survey, Design, Preparation Of Detailed Project Reports, Manufacture, Supply, Transportation, Erection, Testing And Commissioning Of Off-Grid Solar PV With LFP Battery Energy Storage System (BESS) Based Microgrids And Individual Solar Home Systems, Including LT Distribution Network, Internal Household Electrification And Streetlighting, For Electrification Of 85 Guttikoya Tribal Habitations (About 2,020 Households) In The State Of Telangana, Including 5 Years Comprehensive Operation and Maintenance, On Turnkey Basis",
+    "refNo": "TGREDCO/Plg./Guttikoya/2026-27 dated: 01.12.2026",
+    "location": null,
+    "country": "India",
+    "value": "₹5.00 Cr",
+    "dueDate": "2026-12-31",
+    "dueTime": "15:00",
+    "category": "Battery, BESS & Power Electronics",
+    "source": "Telangana e-Procurement (keyword search)",
+    "url": "https://tender.telangana.gov.in/",
+    "linkType": "search",
+    "firstSeen": "2026-12-19",
+    "searchText": "751919",
+    "searchHint": "On Telangana's homepage, click More... (the search page only opens that way), paste the Tender ID into the search box and click Search."
+  },
+  {
+    "id": "AUTO-45adc944cf",
+    "desc": "...Reports,Manufacture, Supply, Transportation, Erection, Testing And Commissioning Of Off-Grid Solar PV With LFP Battery Energy Storage System (BESS) Based Microgrids And Individual Solar Home Systems , Including LT Distribution Network, Internal...",
+    "refNo": null,
+    "location": "Telangana",
+    "country": "India",
+    "value": "₹5.00 Crore",
+    "dueDate": "2026-12-19",
+    "dueTime": null,
+    "category": "Battery, BESS & Power Electronics",
+    "source": "TenderDetail (battery & power electronics listings)",
+    "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58805959/4aeeab2fbcacb55b5fba30d7fe07eae7",
+    "linkType": "direct",
+    "firstSeen": "2026-12-19",
+    "searchText": null,
+    "searchHint": null
   }
 ]
