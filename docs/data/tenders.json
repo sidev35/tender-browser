@@ -4741,5 +4741,22 @@
     "firstSeen": "2026-12-19",
     "searchText": "751919",
     "searchHint": "On Telangana's homepage, click More... (the search page only opens that way), paste the Tender ID into the search box and click Search."
+  },
+  {
+    "id": "AUTO-0e7a245b0d",
+    "desc": "Tender For Supply Installation And Commissioning Of 01No.60 Kw Ev Charging Station",
+    "refNo": null,
+    "location": "Chhattisgarh",
+    "country": "India",
+    "value": null,
+    "dueDate": "2026-12-22",
+    "dueTime": null,
+    "category": "Charger Supply & Installation",
+    "source": "TenderDetail (charging station listing)",
+    "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58966178/a3fce7626b274a5d9e3a43e3682aba25",
+    "linkType": "direct",
+    "firstSeen": "2026-12-19",
+    "searchText": null,
+    "searchHint": null
   }
 ]
