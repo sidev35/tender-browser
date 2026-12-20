@@ -4758,5 +4758,39 @@
     "firstSeen": "2026-12-19",
     "searchText": null,
     "searchHint": null
+  },
+  {
+    "id": "AUTO-0b4df24791",
+    "desc": "...Scheme In Odisha expression of interest For Prebid Tieup For Selection Of Consortium Partner For Development Supply Installation Commissioning Operation And Maintenance Of Electric Vehicle Public Charging Stations In Odisha Under The Pm Edrive Scheme",
+    "refNo": null,
+    "location": "Odisha",
+    "country": "India",
+    "value": null,
+    "dueDate": "2026-12-21",
+    "dueTime": null,
+    "category": "PPP / Concession / CPO Selection",
+    "source": "TenderDetail (charging station listing)",
+    "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58918282/3b5a07a2f0f1d83a10c9dad8f95f0938",
+    "linkType": "direct",
+    "firstSeen": "2026-12-20",
+    "searchText": null,
+    "searchHint": null
+  },
+  {
+    "id": "AUTO-fced106cd2",
+    "desc": "Bids Are invited for Pure Sine Wave Inverter With Lithium Battery",
+    "refNo": null,
+    "location": "Uttarakhand",
+    "country": "India",
+    "value": null,
+    "dueDate": "2027-01-08",
+    "dueTime": null,
+    "category": "Battery, BESS & Power Electronics",
+    "source": "TenderDetail (battery & power electronics listings)",
+    "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/59124893/4055061834cad50674cef23ad2cf8860",
+    "linkType": "direct",
+    "firstSeen": "2026-12-20",
+    "searchText": null,
+    "searchHint": null
   }
 ]
