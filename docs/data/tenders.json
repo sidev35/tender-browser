@@ -5081,5 +5081,39 @@
     "firstSeen": "2026-12-26",
     "searchText": null,
     "searchHint": null
+  },
+  {
+    "id": "AUTO-91f9b25c45",
+    "desc": "Tender for Open Space For The Installation, Operation, And Maintenance Of Electric Vehicle (Ev) Charging Stations At Kamco Athani And Palakkad Units expression of interest For Ev Charging Station",
+    "refNo": null,
+    "location": "Kerala",
+    "country": "India",
+    "value": null,
+    "dueDate": "2027-01-04",
+    "dueTime": null,
+    "category": "Charger Supply & Installation",
+    "source": "TenderDetail (charging station listing)",
+    "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58921398/4e1d5c9c7b78337b26678bdb22edf6b2",
+    "linkType": "direct",
+    "firstSeen": "2026-12-26",
+    "searchText": null,
+    "searchHint": null
+  },
+  {
+    "id": "AUTO-dc062e1736",
+    "desc": "..., Voltmeter 50V Dc , Work Bench With 4 Vices 12Cm Jaw 250 X 120 X 60 Cm , Arbor Press Hand Operated 2 Ton Capacity , Battery Tester To Test 12V 24V , Cut Section Working Model Of Continuous Variable Transmission , Cut Section Working Model Of Rotary...",
+    "refNo": null,
+    "location": "Gujarat",
+    "country": "India",
+    "value": "₹4.76 Lakh",
+    "dueDate": "2027-01-01",
+    "dueTime": null,
+    "category": "Battery, BESS & Power Electronics",
+    "source": "TenderDetail (battery & power electronics listings)",
+    "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58718006/c90cb26470ee5b6f1fc8e1d02dc7f3f0",
+    "linkType": "direct",
+    "firstSeen": "2026-12-26",
+    "searchText": null,
+    "searchHint": null
   }
 ]
